@@ -11,8 +11,8 @@ class JobSpec:
 
 
 JOB_SPECS = {
-    "health": JobSpec("health", "basic remote health proof", 10),
-    "python-smoke": JobSpec("python-smoke", "prove Python executes on the phone Ubuntu environment", 20),
+    "health": JobSpec("health", "emit a labeled health result", 10),
+    "python-smoke": JobSpec("python-smoke", "run a small Python expression on the SSH target", 20),
     "benchmark": JobSpec("benchmark", "small bounded CPU benchmark", 30),
     "setup": JobSpec("setup", "check required local tooling", 20),
 }
